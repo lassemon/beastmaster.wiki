@@ -12,7 +12,7 @@ Beastmaster Ranger Homebrew Fixes
  - The Hunter's Mark can trigger on a maximum of three times of your weapon or Primal Companions hits each turn.<br>
 
 ##### Hunter's Mark damage die table:
-| lvl | die |
+| Ranger lvl | die |
 | --- | --- |
 | 3   | d4  |
 | 5   | d6  |
@@ -40,7 +40,7 @@ You can you use your **Action** to touch your beast and expend a **spell slot** 
 
 Your beast form can be **any beast** from the official rulebooks of varying Challenge Rating according to the following table:
 
-| lvl | CR  |
+| Ranger lvl | CR  |
 | --- | --- |
 | -   | 1/8 |
 | 5   | 1/4 |
