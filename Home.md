@@ -57,10 +57,9 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - You **cannot mount** your Primal Companion
 - Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. 
   - Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
-- The **HP** and **AC** of the Primal Companions beast form are as described of the beast you choose from the official source, but they **cannot exceed** the HP and AC described in the Primal Companion Beast type table in the Players Handbook for a given type, otherwise the beasts stats are unchanged from the official source:
-    - Land: AC 13 + Your WIS Modifier, HP 5 + 5x Ranger Level
-    - Sea:  AC 13 + Your WIS Modifier, HP 5 + 5x Ranger Level
-    - Sky:  AC 13 + Your WIS Modifier, HP 5 + 4x Ranger Level
+- The **AC** of the Primal Companions beast form are as described of the beast you choose from the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
+- The **Max HP** of your Primal Companion is as described in the beasts stats form the official source.
+    - Beasts are much weaked than the RAW rules for Primal Compnation health-wise, which is tradeoff for the utility that the beasts can bring
 - Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
 - Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
 - Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
