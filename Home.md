@@ -1,4 +1,4 @@
-Ranger Homebrew Fixes
+Beastmaster Ranger Homebrew Fixes
 =====
 
 ### Ranger class
