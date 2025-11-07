@@ -49,7 +49,7 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 | 15  | 2   |
 
 ##### Features:
-**Your Primal Companion will have the beasts stats from the source book instead of the generic stats from the Beast type table in the Players Handbook, save for these changes listed below:**
+**Your Primal Companion will have the beasts stats and abilities from the source book instead of the generic stats from the Beast type table in the Players Handbook, save for these changes listed below:**
 - If the beast form has neither **fly speed** or **swim speed** the Primal Companion must be a **Beast of the Land**
 - If the beasts highest speed type is **fly speed** the Primal Companion must be a **Beast of the Sky**
 - If the beasts highest speed type **swim speed** the Primal Companion must be a **Beast of the Sea**
