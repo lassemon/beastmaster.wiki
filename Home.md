@@ -4,7 +4,7 @@ Beastmaster Ranger Homebrew Fixes
 ### Ranger class
 
 #### Hunter's Mark
- - Hunter's Mark is a Bonus Action and is Concentration. The Ranger can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks.
+ - Hunter's Mark is a Bonus Action spell and requires Concentration. The Ranger can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks.
    (Each time you make a concentration save, you roll once; on a failure, both drop)
  - If the your Hunter's Marked target drops to 0HP, you can choose another target that you can see within range as a Free Action on your turn or a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action).
  - If you are a dual wielder, the Hunter's Mark die for your offhand hit is always 1d4 at lower Ranger levels and 1d6 at level 5 and beyond
