@@ -60,10 +60,10 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
     - Land: AC 13 + Your WIS Modifier, HP 5 + 5x Ranger Level
     - Sea:  AC 13 + Your WIS Modifier, HP 5 + 5x Ranger Level
     - Sky:  AC 13 + Your WIS Modifier, HP 5 + 4x Ranger Level
- - Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
- - Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
- - Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
- - A creature that frees itself from a Primal Companions **grapple** is **immune** to that companion's grapple until the end of the **companions next turn**.
+- Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
+- Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
+- Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
+- A creature that frees itself from a Primal Companions **grapple** is **immune** to that companion's grapple until the end of the **companions next turn**.
  - A Primal Companion summoned this way cannot make **multiattacks** and can take only one Attack per turn even if the beast description would describe otherwise, but otherwise its stats remain as they are.
     - (Eventual boon: See Bestial Fury of the beastmaster subclass)
  - +(RAW)
