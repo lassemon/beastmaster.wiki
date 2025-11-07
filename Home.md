@@ -9,8 +9,9 @@ Beastmaster Ranger Homebrew Fixes
  - If the your Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
    (Yes you can wait until your next turn and use the Free Action then)
  - If you are a **dual wielder**, the Hunter's Mark die for your offhand hit is intially 1d4 and scales to 1d6 when you reach Ranger lvl 5
- - The Hunter's Mark can trigger on a maximum of three of your weapon or Primal Companions hits each turn.
-(otherwise RAW)
+ - The Hunter's Mark can trigger on a maximum of three of your weapon or Primal Companions hits each turn.<br>
+
+(Hunter's Mark remains otherwise RAW)
 
 ##### Hunter's Mark damage die table:
 | lvl | die |
