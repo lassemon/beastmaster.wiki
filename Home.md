@@ -55,7 +55,7 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - If the beasts highest speed type **swim speed** the Primal Companion must be a **Beast of the Sea**
 - If the beast has two or more speeds equally high (must be highest speed) you can choose between the appropriate Primal Companion Beast type for that speed
 - You **cannot mount** your Primal Companion
-- Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**.
+- Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 - The HP and AC are of the beast form you choose from the official source, but they cannot exceed the HP and AC described in the Primal Companion Beast type table in the Players Handbook for a given type, otherwise the beasts stats are unchanged from the official source.
     - Land: AC 13 + Your WIS Modifier, HP 5 + 5x Ranger Level
     - Sea:  AC 13 + Your WIS Modifier, HP 5 + 5x Ranger Level
