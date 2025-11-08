@@ -58,7 +58,7 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. 
   - Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 - The **AC** of the Primal Companions beast form are as described of the beast you choose from the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
-- The **Max HP** of your Primal Companion is as described in the beasts stats form the official source + 2x your Ranger level
+- The **Max HP** of your Primal Companion is as described in the beasts stats form the official source + 2x your Ranger level with a **maximum of 5 + 5x Ranger Level**
     - A.k.a _"Less of a tank, more of utility"_
 - Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
 - Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
