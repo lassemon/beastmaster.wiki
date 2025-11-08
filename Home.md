@@ -64,8 +64,8 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
 - Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
 - A creature that frees itself from a Primal Companions **grapple** is **immune** to that companion's grapple until the end of the **companions next turn**.
- - A Primal Companion summoned this way cannot make **multiattacks** and can take only one Attack per turn even if the beast description would describe otherwise, but otherwise its stats remain as they are.
-    - (Eventual boon: See Bestial Fury of the beastmaster subclass)
+- A Primal Companion summoned this way cannot make **multiattacks** and can take only one Attack per turn even if the beast description would describe otherwise, but otherwise its stats remain as they are.
+  - (Eventual boon: See Bestial Fury of the beastmaster subclass)
 
 +(The Primal Companion remains otherwise RAW)
 
