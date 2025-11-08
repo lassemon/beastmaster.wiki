@@ -66,7 +66,8 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - A creature that frees itself from a Primal Companions **grapple** is **immune** to that companion's grapple until the end of the **companions next turn**.
  - A Primal Companion summoned this way cannot make **multiattacks** and can take only one Attack per turn even if the beast description would describe otherwise, but otherwise its stats remain as they are.
     - (Eventual boon: See Bestial Fury of the beastmaster subclass)
- - +(RAW)
+
++(The Primal Companion remains otherwise RAW)
 
 
 ######  Subclass Features
@@ -84,7 +85,8 @@ You can now use your Primal Companion as a **Mount** provided it's the same size
  - Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
  - While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
  - While mounted on your Primal Companion, either of you cannot take the Dash action unless your companion **forgoes all attacks this turn**.
-+(RAW)
+
++(Beastmaster subclass remains otherwise RAW)
 
 
 
