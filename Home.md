@@ -77,7 +77,8 @@ In combat, the beast acts during your turn. It can **Move** and use its **Reacti
 ###### Beast Master Level 7: Exceptional Training
 Your beast can now take the **Dash, Disengage, Dodge Action** as it's own **Bonus Action**
 **OR** as your **Bonus Action, when the companion is adjacent to a creature you can see, it can use a **Help Action** to give you **advantage** on that creature for your next attack this turn.
-+(RAW)
+<br>
++(otherwise RAW)
 
 ###### Beast Master Level 11: Bestial Fury
 When your beast takes the **Attack action**, you can expend your **Bonus Action **to allow the beast a **second attack**.
