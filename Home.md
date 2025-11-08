@@ -59,6 +59,10 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
   - Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 - The **AC** of the Primal Companions beast form are as described of the beast you choose from the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
 - The **Max HP** of your Primal Companion is as described in the beasts stats form the official source + 2x your Ranger level with a **maximum of 5 + 5x Ranger Level**
+    - e.g a Primal Companion of a lvl 5 Ranger in the form of 
+       - a Bat would have HP of 11 (1+2x5)
+       - a Wolf would have HP of 21 (11+2x5)
+       - a Saber-Toothed Tiger would have HP of 30 (otherwise 52 but capped by the 5 + 5x Ranger level limit)
     - A.k.a _"Less of a tank, more of utility"_
 - Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
 - Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
