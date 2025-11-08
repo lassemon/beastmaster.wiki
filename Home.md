@@ -41,10 +41,10 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 
 | Ranger lvl | CR  |
 | --- | --- |
-| -   | 1/4 |
-| 5   | 1/2 |
-| 9   | 1   |
-| 11  | 2   |
+| -   | 1/2 |
+| 5   | 1   |
+| 9   | 2   |
+| 11  | 3   |
 
 ##### Features:
 **Your Primal Companion will have the beasts stats and abilities from the source book instead of the generic stats from the Beast type table in the Players Handbook, save for these changes listed below:**
