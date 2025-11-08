@@ -59,7 +59,7 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
   - Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 - The **AC** of the Primal Companions beast form are as described of the beast you choose from the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
 - The **Max HP** of your Primal Companion is as described in the beasts stats form the official source.
-    - Beasts are much weaked than the RAW rules for Primal Compnation health-wise, especially on later levels, which is tradeoff for the utility that the beasts can bring in this ruleset. A.k.a _"Less of a tank, more of utility"_
+    - Beasts are much weaked than the RAW rules for Primal Companion health-wise, especially on later levels, which is tradeoff for the utility that the beasts can bring in this ruleset. A.k.a _"Less of a tank, more of utility"_
 - Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
 - Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
 - Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
