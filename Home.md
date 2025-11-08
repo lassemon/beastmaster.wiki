@@ -28,7 +28,7 @@ You can now score a Critical Hit on a roll of 18–20 on your Hunter's Marked ta
 
 ###### Level 20: Foe Slayer (replace RAW)
 If your Hunter's Marked target is below 50% HP, your weapon attacks against it deal damage as if the target were vulnerable, ignoring resistance.<br>
-(yes that means double the dice on a crit and double that damage on account of vulnerability)<br>
+(yes that means **first** double the dice on a crit and **then** double that damage on account of vulnerability)<br>
 Vulnerability ends if the target regenerates above 50% or after 1 minute, whichever comes first.
 
 
