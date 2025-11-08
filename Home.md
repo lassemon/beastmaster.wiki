@@ -41,17 +41,16 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 
 | Ranger lvl | CR  |
 | --- | --- |
-| -   | 1/8 |
-| 5   | 1/4 |
-| 9   | 1/2 |
-| 11  | 1   |
-| 15  | 2   |
+| -   | 1/4 |
+| 5   | 1/2 |
+| 9   | 1   |
+| 11  | 2   |
 
 ##### Features:
 **Your Primal Companion will have the beasts stats and abilities from the source book instead of the generic stats from the Beast type table in the Players Handbook, save for these changes listed below:**
-- If the beast form has neither **fly speed** or **swim speed** the Primal Companion must be a **Beast of the Land**
-- If the beasts highest speed type is **fly speed** the Primal Companion must be a **Beast of the Sky**
-- If the beasts highest speed type **swim speed** the Primal Companion must be a **Beast of the Sea**
+- If the beast form has neither **fly speed** or **swim speed** the Primal Companion is a **Beast of the Land**
+- If the beasts highest speed type is **fly speed** the Primal Companion is a **Beast of the Sky**
+- If the beasts highest speed type **swim speed** the Primal Companion is a **Beast of the Sea**
 - If the beast has two or more speeds equally high (must be highest speed) you can choose between the appropriate Primal Companion Beast types for any of those speeds
 - You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
 - Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. 
