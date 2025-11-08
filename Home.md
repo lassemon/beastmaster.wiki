@@ -54,7 +54,7 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - If the beasts highest speed type is **fly speed** the Primal Companion must be a **Beast of the Sky**
 - If the beasts highest speed type **swim speed** the Primal Companion must be a **Beast of the Sea**
 - If the beast has two or more speeds equally high (must be highest speed) you can choose between the appropriate Primal Companion Beast type for that speed
-- You **cannot mount** your Primal Companion
+- You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
 - Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. 
   - Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 - The **AC** of the Primal Companions beast form are as described of the beast you choose from the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
@@ -82,7 +82,7 @@ Your beast can now take the **Dash, Disengage, Dodge Action** as it's own **Bonu
 When your beast takes the **Attack action**, you can expend your **Bonus Action **to allow the beast a **second attack**.
 You can now use your Primal Companion as a **Mount** provided it's the same size or lager than you. 
  - Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
- - While mounted on your Primal Companion, you can’t benefit from **Mounted Combatant**.
+ - While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
  - While mounted on your Primal Companion, either of you cannot take the Dash action unless your companion **forgoes all attacks this turn**.
 +(RAW)
 
