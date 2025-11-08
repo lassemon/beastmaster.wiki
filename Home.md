@@ -52,7 +52,7 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 - If the beast form has neither **fly speed** or **swim speed** the Primal Companion must be a **Beast of the Land**
 - If the beasts highest speed type is **fly speed** the Primal Companion must be a **Beast of the Sky**
 - If the beasts highest speed type **swim speed** the Primal Companion must be a **Beast of the Sea**
-- If the beast has two or more speeds equally high (must be highest speed) you can choose between the appropriate Primal Companion Beast type for that speed
+- If the beast has two or more speeds equally high (must be highest speed) you can choose between the appropriate Primal Companion Beast types for any of those speeds
 - You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
 - Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. 
   - Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
