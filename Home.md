@@ -82,7 +82,7 @@ as your **Bonus Action**, when the companion is adjacent to a creature you can s
 +(otherwise RAW)
 
 ###### Beast Master Level 11: Bestial Fury
-When your beast takes the **Attack action**, you can expend your **Bonus Action **to allow the beast a **second attack**.
+When your beast takes the **Attack action**, you can expend your **Bonus Action** to allow the beast a **second attack**.
 You can now use your Primal Companion as a **Mount** provided it's the same size or lager than you. 
  - Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
  - While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
