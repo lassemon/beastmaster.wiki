@@ -71,8 +71,8 @@ Your beast form can be **any beast** from the official rulebooks of varying Chal
 
 
 ######  Subclass Features
-In combat, the beast acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the beast has no Bonus Action.
-+(RAW)
+In combat, the beast acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the beast has no Bonus Action.<br>
++(otherwise RAW)
 
 ###### Beast Master Level 7: Exceptional Training
 Your beast can now take the **Dash, Disengage, Dodge Action** as it's own **Bonus Action**
