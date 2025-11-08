@@ -86,7 +86,7 @@ as your **Bonus Action**, when the companion is adjacent to a creature you can s
 - You can now use your Primal Companion as a **Mount** provided it's the same size or lager than you. 
 - Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
 - While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
-- While mounted on your Primal Companion, neither of you cannot take the Dash action unless your companion **forgoes all attacks this turn**.
+- While mounted on your Primal Companion, neither of you can take the Dash action unless your companion **forgoes all attacks this turn**.
   - No disengage dashing drive-by quadruple attacks
 
 +(Beastmaster subclass remains otherwise RAW)
