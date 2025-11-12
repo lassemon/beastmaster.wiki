@@ -72,7 +72,7 @@ You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell tha
 
 If the Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
 
-If you are a **dual wielder**, the Hunter's Mark die for your offhand hit is intially 1d4 and scales to 1d6 when you reach Ranger lvl 5
+If you have the **[dual wielder](https://www.aidedd.org/feat/dual-wielder)** feat, the Hunter's Mark die for your offhand hit is intially 1d4 and scales to 1d6 when you reach Ranger lvl 5
 
 The Hunter's Mark can trigger on a maximum of **three times** of your weapon or Primal Companions hits each turn.<br>
 
