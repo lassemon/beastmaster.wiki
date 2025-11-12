@@ -187,8 +187,8 @@ Your Primal Companion will have the beasts stats and abilities from the source b
 
 You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
 
-Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. 
-  * Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
+Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. <br/>
+ ~ Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 
 Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
 
