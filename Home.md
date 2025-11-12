@@ -190,8 +190,6 @@ You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles
 Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. <br/>
  ~ Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 
-Your Primal Companion will do damage based on the official sources description (This replaces the Beast's Strike entirely)
-
 Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modifier or your Strength modifier**, which ever is higher.
 
 Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
