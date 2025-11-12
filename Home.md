@@ -199,14 +199,14 @@ A creature that frees itself or is freed from a Primal Companions **status effec
 A Primal Companion summoned this way cannot make **multiattacks** and can take only **one Attack action** per turn even if the beast description would say otherwise.
 
 
-### Beast Master Level 7: Exceptional Training (**Changed)
+### Level 7: Exceptional Training (**Changed)
 Your Primal Companion can now take the **Dash**, **Disengage** or **Dodge** Action as it's own **Bonus Action**<br>
   **OR**<br>
 as your **Bonus Action**, when the companion is adjacent to a creature you can see, it can use a **Help Action** to give you **advantage** on that creature for your next attack this turn.
 
 In addition, whenever the Primal Companion hits with an attack and deals damage, it can deal your choice of Force damage or its normal damage type.
 
-### Beast Master Level 11: Bestial Fury (**Changed)
+### Level 11: Bestial Fury (**Changed)
 When your Primal Companion takes the **Attack action**, you can expend your **Bonus Action** to allow the Primal Companion a **second attack**.<br>
 
 You can now use your Primal Companion as a **[Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** provided it's the same size or lager than you and with the following caveats:
