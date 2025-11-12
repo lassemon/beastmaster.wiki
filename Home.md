@@ -213,7 +213,7 @@ You can now use your Primal Companion as a **[Mount](https://roll20.net/compendi
  * Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
  * While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
  * While mounted on your Primal Companion, neither of you can take the Dash action unless your companion **forgoes all attacks this turn**.
- * No disengage dashing drive-by quadruple attacks
+   * No disengage dashing drive-by quadruple attacks
 
 ### Level 15: Share Spells (RAW)
 When you cast a spell targeting yourself, you can also affect your Primal Companion with the spell if the Primal Companion is within 30 feet of you.
