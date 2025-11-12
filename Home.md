@@ -178,11 +178,11 @@ The Primal Companion vanishes if you die.
 
 Your Primal Companion will have the beasts stats and abilities from the source book (Rewriting the 2024 "Beast of the X" -rules), expect for its AC and HP which are determined as follows:
  * The **AC** of the Primal Companion is as described in the beasts stats in the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
- * The **Max HP** of your Primal Companion is as described in the beasts stats in the official source + 2x your Ranger level with a **maximum of 5 + 5x Ranger Level**
+ * The **Max HP** of your Primal Companion is as described in the beasts stats in the official source + 2x your Ranger level with a **maximum of 5x Ranger Level**
     - e.g a Primal Companion of a lvl 5 Ranger in the form of 
        - a [Bat](https://roll20.net/compendium/dnd5e/Bat#content) would have HP of 11 (1+2x5)
        - a [Wolf](https://roll20.net/compendium/dnd5e/Wolf#content) would have HP of 21 (11+2x5)
-       - a [Brown Bear](https://roll20.net/compendium/dnd5e/Brown%20Bear#content) would have HP of 30 (otherwise 34 but capped by the 5 + 5x Ranger level limit)
+       - a [Brown Bear](https://roll20.net/compendium/dnd5e/Brown%20Bear#content) would have HP of 25 (otherwise 34 but capped by the 5x Ranger level limit)
     - A.k.a _"Less of a tank, more of utility"_
 
 You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
