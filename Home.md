@@ -194,7 +194,7 @@ Your Primal Companions attack bonus is your **Proficiency Bonus + Dexterity Modi
 
 Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**
 
-A creature that frees itself or is freed from a Primal Companions **grapple** is **immune** to that companion's grapple until the end of the **companions next turn**.
+A creature that frees itself or is freed from a Primal Companions **status effect** (such as grapple or poisoned) is **immune** to that companion's effect until the end of the **companions next turn**.
 
 A Primal Companion summoned this way cannot make **multiattacks** and can take only **one Attack action** per turn even if the beast description would say otherwise.
 
