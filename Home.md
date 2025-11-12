@@ -182,7 +182,7 @@ Your Primal Companion will have the beasts stats and abilities from the source b
     - e.g a Primal Companion of a lvl 5 Ranger in the form of 
        - a [Bat](https://roll20.net/compendium/dnd5e/Bat#content) would have HP of 11 (1+2x5)
        - a [Wolf](https://roll20.net/compendium/dnd5e/Wolf#content) would have HP of 21 (11+2x5)
-       - a [Saber-Toothed Tiger](https://roll20.net/compendium/dnd5e/Saber-Toothed%20Tiger#content) would have HP of 30 (otherwise 52 but capped by the 5 + 5x Ranger level limit)
+       - a [Brown Bear](https://roll20.net/compendium/dnd5e/Brown%20Bear#content) would have HP of 30 (otherwise 34 but capped by the 5 + 5x Ranger level limit)
     - A.k.a _"Less of a tank, more of utility"_
 
 You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
