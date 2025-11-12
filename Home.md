@@ -185,7 +185,7 @@ Your Primal Companion will have the beasts stats and abilities from the source b
        - a [Brown Bear](https://roll20.net/compendium/dnd5e/Brown%20Bear#content) would have HP of 25 (otherwise 34 but capped by the 5x Ranger level limit)
     - A.k.a _"Less of a tank, more of utility"_
 
-You **cannot [mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
+You **cannot [Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** your Primal Companion
 
 Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. <br/>
  ~ Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
@@ -209,7 +209,7 @@ In addition, whenever the Primal Companion hits with an attack and deals damage,
 ### Beast Master Level 11: Bestial Fury (**Changed)
 When your Primal Companion takes the **Attack action**, you can expend your **Bonus Action** to allow the Primal Companion a **second attack**.<br>
 
-You can now use your Primal Companion as a **Mount** provided it's the same size or lager than you and with the following caveats:
+You can now use your Primal Companion as a **[Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** provided it's the same size or lager than you and with the following caveats:
  * Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
  * While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
  * While mounted on your Primal Companion, neither of you can take the Dash action unless your companion **forgoes all attacks this turn**.
