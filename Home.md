@@ -65,7 +65,7 @@ If another Ranger feature gives you spells that you always have prepared, those 
 **_Spellcasting Focus_**. You can use a Druidic Focus as a Spellcasting Focus for your Ranger spells.
 
 ### Level 1: Favored Enemy (**Changed)
-You always have the **Hunter’s Mark** spell prepared. You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest.
+You always have the **Hunter’s Mark** spell prepared. You can cast it initially twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest.
 
 You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks. The Hunter's Mark damage die scales as shown in the Hunter's Mark damage die table, shown below.<br>
 (Each time you make a Concentration save, you roll once; on a failure, **both drop**)
