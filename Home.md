@@ -170,7 +170,9 @@ You can you use your **Action** to touch your Primal Companion and expend a **sp
 In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
 The **Attack** action can be one in its stat block.<br/>
 If the Primal Companion has died within the last hour, you can you use your **Action** to touch it and expend a **spell slot** of 1st level or higher. The Primal Companion returns to life after 1 minute with all its **Hit Points** restored.<br/>
-The new Primal Companion appears in an unoccupied space within 5 feet of you, and you choose its beast form. If you already have a Primal Companion from this feature, it vanishes when the new Primal Companion appears.<br/>
+The new Primal Companion appears in an unoccupied space within 5 feet of you, and you choose its beast form. <br/>
+
+When summoning the companion, if you already have a Primal Companion from this feature, it vanishes when the new Primal Companion appears.<br/>
 
 The Primal Companion vanishes if you die.
 
