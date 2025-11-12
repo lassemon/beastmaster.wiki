@@ -85,7 +85,7 @@ The Hunter's Mark can trigger on a maximum of **three times** of your weapon or 
 | 12  | d10 |
 | 16  | d12 |
 
-The number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels.
+The number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels, as shown in the Favored Enemy column of the Ranger Features table.
 
 ### Level 1: Weapon Mastery (RAW)
 Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longbows and Shortswords.
