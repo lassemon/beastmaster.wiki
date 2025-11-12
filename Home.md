@@ -67,7 +67,7 @@ If another Ranger feature gives you spells that you always have prepared, those 
 ### Level 1: Favored Enemy (**Changed)
 You always have the **Hunter’s Mark** spell prepared. You can cast it initially twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest.
 
-You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks. The Hunter's Mark damage die scales as shown in the Hunter's Mark damage die table, shown below.<br>
+You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks. The Hunter's Mark damage die scales as shown in the Hunter's Mark damage die table below.<br>
 (Each time you make a Concentration save, you roll once; on a failure, **both drop**)
 
 If the Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
