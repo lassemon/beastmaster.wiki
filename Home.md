@@ -175,7 +175,7 @@ Whenever you finish a **Long Rest**, you can summon a different Primal Companion
 The Primal Companion vanishes if you die.
 
 Your Primal Companion will have the beasts stats and abilities from the source book (Rewriting the 2024 "Beast of the X" -rules), expect for its AC and HP which are determined as follows:
- * The **AC** of the Primal Companion is as described in the beasts stats inthe official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
+ * The **AC** of the Primal Companion is as described in the beasts stats in the official source, but it **cannot exceed** AC 13 + Your WIS Modifier. 
  * The **Max HP** of your Primal Companion is as described in the beasts stats in the official source + 2x your Ranger level with a **maximum of 5 + 5x Ranger Level**
     - e.g a Primal Companion of a lvl 5 Ranger in the form of 
        - a [Bat](https://roll20.net/compendium/dnd5e/Bat#content) would have HP of 11 (1+2x5)
@@ -196,7 +196,7 @@ Any Save DC or escape DC of your Primal Companion form is always **your own Spel
 
 A creature that frees itself or is freed from a Primal Companions **grapple** is **immune** to that companion's grapple until the end of the **companions next turn**.
 
-A Primal Companion summoned this way cannot make **multiattacks** and can take only **one Attack action** per turn even if the beast description would describe otherwise
+A Primal Companion summoned this way cannot make **multiattacks** and can take only **one Attack action** per turn even if the beast description would say otherwise.
 
 
 ### Beast Master Level 7: Exceptional Training (**Changed)
