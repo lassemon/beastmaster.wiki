@@ -170,7 +170,7 @@ You can you use your **Action** to touch your Primal Companion and expend a **sp
 In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
 The **Attack** action can be one in its stat block.<br/>
 
-If the Primal Companion has been dead for more than an hour, you cannot again until after your next **Long Rest**<br/>
+If the Primal Companion has been dead for more than an hour, you cannot summon it again until after your next **Long Rest**<br/>
 
 When summoning the companion, if you already have a Primal Companion from this feature, it vanishes when the new Primal Companion appears.<br/>
 
