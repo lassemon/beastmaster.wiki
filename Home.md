@@ -166,7 +166,7 @@ The Primal Companions form can be **any beast** from the official rulebooks of v
 | 9   | 2   |
 | 11  | 3   |
 
-You can you use your **Action** to touch your Primal Companion and expend a **spell slot** of 1st level or higher to change the Primal Companions beast form, the new form takes shape after 1 minute.<br/>
+You can you use your **Action** to touch your Primal Companion and expend a **spell slot** of 1st level or higher to change the Primal Companions beast form, the new form takes shape after 1 minute with all its **Hit Points** restored.<br/>
 In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
 The **Attack** action can be one in its stat block.<br/>
 If the Primal Companion has died within the last hour, you can you use your **Action** to touch it and expend a **spell slot** of 1st level or higher. The Primal Companion returns to life after 1 minute with all its **Hit Points** restored.<br/>
