@@ -192,7 +192,7 @@ Once per Short Rest, you can use your action to comprehend and verbally communic
 
 Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC** despite what is says on the beasts stats
 
-A creature that frees itself or is freed from a Primal Companions **status effect** (such as grapple or poisoned) is **immune** to that companion's effect until the end of the **companions next turn**.
+**_Staggered Resistance_**. If a creature succeeds on a saving throw against an effect caused by your Primal Companion’s attack or ability (such as being grappled, restrained, knocked prone, poisoned, pushed, or having its speed reduced), or if it escapes a grapple or restraint caused by your Primal Companion, that creature is immune to the same effect from that Primal Companion until the end of your next turn.
 
 A Primal Companion summoned this way cannot make **multiattacks** and can take only **one Attack action** per turn even if the beast description would say otherwise.
 
