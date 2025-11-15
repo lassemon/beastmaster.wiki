@@ -167,7 +167,7 @@ The Primal Companions form can be **any beast** from the official rulebooks of v
 
 You can you use your **Action** to touch your Primal Companion and expend a **spell slot** of 1st level or higher to change the Primal Companions beast form, the new form takes shape after 1 minute and it regains hit points equal to **2 × your Ranger level**.<br/>
 
-In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
+In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and make one **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
 The **Attack** action must be one in its stat block and respect the rules described in the attack (such as Recharge) or a standard combat option it can legally perform (such as Shove).<br/>
 The companion can only choose combat options it meets the physical requirements for (e.g., it needs appendages to Grapple).
 It can’t use legendary, lair, or spellcasting traits.
