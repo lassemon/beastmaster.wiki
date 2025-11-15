@@ -190,9 +190,9 @@ You **cannot [Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles
 Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. <br/>
  ~ Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
 
-The Primal Companions **Attack Bonus** is always your **Proficiency Bonus** + Your **Dexterity Modifier** or **Strength Modifier**, which ever is higher.
+The Primal Companions **Attack Bonus** is always your **Proficiency Bonus** + Your **Dexterity Modifier** or **Strength Modifier**, which ever is higher. Ignore the attack bonus in the beast’s stat block.
 
-Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC** despite what is says on the beasts stats
+Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC**. Ignore the save DCs in the beast’s stat block.
 
 **_Staggered Resistance_**. If a creature succeeds on a saving throw against an effect caused by your Primal Companion’s attack or ability (such as being grappled, restrained, knocked prone, poisoned, pushed, or having its speed reduced), or if it escapes a grapple or restraint caused by your Primal Companion, that creature is immune to the same effect from that Primal Companion until the end of your next turn.
 
