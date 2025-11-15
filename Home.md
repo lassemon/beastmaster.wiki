@@ -74,7 +74,7 @@ You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell tha
 
 If the Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
 
-The Hunter's Mark can trigger on a maximum of **three times** of your weapon or Primal Companions hits each turn.<br>
+The Hunter's Mark can trigger on a maximum of **three times** of your weapon or Primal Companions hits each round.<br>
 
 ##### Hunter's Mark damage die table:
 | Ranger lvl | die |
@@ -161,7 +161,7 @@ The Primal Companions form can be **any beast** from the official rulebooks of v
 
 | Ranger lvl | CR  |
 | --- | --- |
-| -   | 1/2 |
+| 3   | 1/2 |
 | 5   | 1   |
 | 9   | 2   |
 | 11  | 3   |
