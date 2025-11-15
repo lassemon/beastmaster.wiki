@@ -46,7 +46,6 @@ As a Ranger, you gain the following class features when you reach the specified 
 </table>
 
 
-
 ### Level 1: Spellcasting (RAW)
 You have learned to channel the magical essence of nature to cast spells.
 
@@ -170,6 +169,7 @@ You can you use your **Action** to touch your Primal Companion and expend a **sp
 In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and make one **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
 The **Attack** action must be one in its stat block and respect the rules described in the attack (such as Recharge) or a standard combat option it can legally perform (such as Shove).<br/>
 The companion can only choose combat options it meets the physical requirements for (e.g., it needs appendages to Grapple).
+The companion makes all ability checks based on its stats table without adding a Proficiency Bonus to any check.
 It can’t use legendary, lair, or spellcasting traits.
 
 If the Primal Companion has been dead for more than an hour, you cannot summon it again until after your next **Long Rest**<br/>
