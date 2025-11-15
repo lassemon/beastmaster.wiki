@@ -153,7 +153,7 @@ Vulnerability ends if the target regenerates above 50% or after 1 minute, whiche
 ## Ranger Subclass Beastmaster
 
 ### Level 3: Primal Companion (**Changed)
-Once per **Long Rest** you can use an **Action** without expending a spell slot to magically summon a Primal Companion that comes to life after 1 minute. The companion which draws strength from your bond with nature and can take multiple beast forms.
+Once per **Long Rest** you can use an **Action** without expending a spell slot to magically summon a Primal Companion that comes to life after 1 minute. The companion draws strength from your bond with nature and can take multiple beast forms.
 
 The Primal Companion is friendly to you and your companions and obeys your commands. The Primal Companion bears primal markings, indicating its supernatural origin.
 
