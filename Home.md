@@ -146,7 +146,6 @@ You gain an Epic Boon feat or another feat of your choice for which you qualify.
 
 ### Level 20: Foe Slayer (**Changed)
 When your Hunter's Marked target is below 50% HP, your next weapon attack against it deals damage as if the target were vulnerable, ignoring resistance.<br>
-Vulnerability ends if the target regenerates above 50%.
 You can use this ability once per **Short Rest**.
 
 
@@ -170,6 +169,7 @@ You can you use your **Action** to touch your Primal Companion and expend a **sp
 
 In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
 The **Attack** action must be one in its stat block and respect the rules described in the attack (such as Recharge) or a standard combat option it can legally perform (such as Shove).<br/>
+The companion can only choose combat options it meets the physical requirements for (e.g., it needs appendages to Grapple).
 It can’t use legendary, lair, or spellcasting traits.
 
 If the Primal Companion has been dead for more than an hour, you cannot summon it again until after your next **Long Rest**<br/>
