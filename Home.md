@@ -67,6 +67,8 @@ If another Ranger feature gives you spells that you always have prepared, those 
 ### Level 1: Favored Enemy (**Changed)
 You always have the **Hunter’s Mark** spell prepared. You can cast it initially twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest.
 
+The number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels, as shown in the Favored Enemy column of the Ranger Features table.
+
 You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks. The Hunter's Mark damage die scales as shown in the Hunter's Mark damage die table below.<br>
 (Each time you make a Concentration save, you roll once; on a failure, **both drop**)
 
@@ -84,8 +86,6 @@ The Hunter's Mark can trigger on a maximum of **three times** of your weapon or 
 | 9   | d8  |
 | 12  | d10 |
 | 16  | d12 |
-
-The number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels, as shown in the Favored Enemy column of the Ranger Features table.
 
 ### Level 1: Weapon Mastery (RAW)
 Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longbows and Shortswords.
