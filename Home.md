@@ -10,10 +10,10 @@ As a Ranger, you gain the following class features when you reach the specified 
       <th rowspan="2">Proficiency Bonus</th>
       <th rowspan="2">Class Features</th>
       <th rowspan="2">Hunter's Mark Uses<br> per Long Rest</th>
-      <th colspan="6">Spell Slots per Spell Level</th>
+      <th rowspan="2">Prepared Spells</th>
+      <th colspan="5">Spell Slots per Spell Level</th>
     </tr>
     <tr>
-      <th>Prepared Spells</th>
       <th>1st</th>
       <th>2nd</th>
       <th>3rd</th>
@@ -189,6 +189,8 @@ You **cannot [Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles
 
 Once per Short Rest, you can use your action to comprehend and verbally communicate with your Primal Companion for **1 minute**. <br/>
  ~ Otherwise the Primal Companion will understand your commands but will not be able to communicate back.
+
+The Primal Companions **Attack Bonus* is always your **Proficiency Bonus** + Your **Dexterity Modifier** or **Strength Modifier**, which ever is higher.
 
 Any Save DC or escape DC of your Primal Companion form is always **your own Spell Save DC** despite what is says on the beasts stats
 
