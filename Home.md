@@ -155,7 +155,7 @@ Once per **Long Rest** you can use an **Action** without expending a spell slot 
 
 The Primal Companion is friendly to you and your companions and obeys your commands. The Primal Companion bears primal markings, indicating its supernatural origin.
 
-The Primal Companions form can be **any beast** from the official rulebooks of varying Challenge Rating according to the following table:
+The Primal Companions form can be **any beast** your character has seen before from the official rulebooks of varying Challenge Rating according to the following table:
 
 | Ranger lvl | CR  |
 | --- | --- |
