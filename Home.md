@@ -69,7 +69,7 @@ You always have the **Hunter’s Mark** spell prepared. You can cast it initiall
 
 The number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels, as shown in the Favored Enemy column of the Ranger Features table.
 
-You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that does not give you extra attacks. The Hunter's Mark damage die scales as shown in the Hunter's Mark damage die table below.<br>
+You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell that neither grants you additional weapon attacks nor creates additional attacking creatures. The Hunter's Mark damage die scales as shown in the Hunter's Mark damage die table below.<br>
 (Each time you make a Concentration save, you roll once; on a failure, **both drop**)
 
 If the Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
