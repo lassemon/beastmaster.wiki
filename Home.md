@@ -126,7 +126,8 @@ Primal forces now help fuel you on your journeys, granting you the following ben
 **_Decrease Exhaustion_**. Whenever you finish a Short Rest, your Exhaustion level, if any, decreases by 1.
 
 ### Level 13: Relentless Hunter (RAW)
-Taking damage can’t break your **Concentration** on **Hunter’s Mark**. Only regular concentration spells drop now if failing on a concentration check.
+Taking damage can’t break your **Concentration** on **Hunter’s Mark**.
+When a single concentration check would end Hunter’s Mark and another spell you’re concentrating on, Hunter’s Mark doesn’t end; the other spell ends.
 
 ### Level 14: Nature’s Veil (RAW)
 You invoke spirits of nature to magically hide yourself. As a Bonus Action, you can give yourself the Invisible condition until the end of your next turn.
@@ -165,10 +166,11 @@ The Primal Companions form can be **any beast** from the official rulebooks of v
 | 9   | 2   |
 | 11  | 3   |
 
-You can you use your **Action** to touch your Primal Companion and expend a **spell slot** of 1st level or higher to change the Primal Companions beast form, the new form takes shape after 1 minute with all its **Hit Points** restored.<br/>
+You can you use your **Action** to touch your Primal Companion and expend a **spell slot** of 1st level or higher to change the Primal Companions beast form, the new form takes shape after 1 minute and it regains hit points equal to **2 × your Ranger level**.<br/>
 
 In combat, the Primal Companion acts during your turn. It can **Move** and use its **Reaction** and **Attack** on its own, the Primal Companion has no **Bonus Action**.<br/>
-The **Attack** action can be one in its stat block.<br/>
+The **Attack** action must be one in its stat block and respect the rules described in the attack (such as Recharge).<br/>
+It can’t use legendary, lair, or spellcasting traits.
 
 If the Primal Companion has been dead for more than an hour, you cannot summon it again until after your next **Long Rest**<br/>
 
@@ -210,9 +212,10 @@ In addition, whenever the Primal Companion deals damage with an attack (not incl
 When your Primal Companion takes the **Attack action**, you can expend your **Bonus Action** to allow the Primal Companion a **second attack**.<br>
 In addition, the first time each turn it hits a creature under the effect of your **Hunter’s Mark** spell, the beast deals extra Force damage equal to the bonus damage of that spell (provided that not all usages [3] of the Hunter's Mark damage have been used this turn already).
 
-You can now use your Primal Companion as a **[Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** provided it's the same size or lager than you and with the following caveats:
+You can now use your Primal Companion as a **[Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** provided it's the same size or larger than you and with the following caveats:
  * Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
  * While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
+ * While mounted on your Primal Companion, the companion uses the controlled mount rules. It provokes opportunity attacks as normal. You can still use subclass features that require your Bonus Action.
  * While mounted on your Primal Companion, neither of you can take the Dash action unless your companion **forgoes all attacks this turn**.
    * No disengage dashing drive-by quadruple attacks
 
