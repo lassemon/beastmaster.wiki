@@ -9,7 +9,7 @@ As a Ranger, you gain the following class features when you reach the specified 
       <th rowspan="2">Level</th>
       <th rowspan="2">Proficiency Bonus</th>
       <th rowspan="2">Class Features</th>
-      <th rowspan="2">Favored Enemy</th>
+      <th rowspan="2">Hunter's Mark Uses<br> per Long Rest</th>
       <th colspan="6">Spell Slots per Spell Level</th>
     </tr>
     <tr>
@@ -74,8 +74,6 @@ You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell tha
 
 If the Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
 
-If you have the **[dual wielder](https://www.aidedd.org/feat/dual-wielder)** feat, the Hunter's Mark die for your offhand hit is intially 1d4 and scales to 1d6 when you reach Ranger lvl 5
-
 The Hunter's Mark can trigger on a maximum of **three times** of your weapon or Primal Companions hits each turn.<br>
 
 ##### Hunter's Mark damage die table:
@@ -128,7 +126,7 @@ Primal forces now help fuel you on your journeys, granting you the following ben
 **_Decrease Exhaustion_**. Whenever you finish a Short Rest, your Exhaustion level, if any, decreases by 1.
 
 ### Level 13: Relentless Hunter (RAW)
-Taking damage can’t break your **Concentration** on **Hunter’s Mark**.
+Taking damage can’t break your **Concentration** on **Hunter’s Mark**. Only regular concentration spells drop now if failing on a concentration check.
 
 ### Level 14: Nature’s Veil (RAW)
 You invoke spirits of nature to magically hide yourself. As a Bonus Action, you can give yourself the Invisible condition until the end of your next turn.
@@ -137,6 +135,7 @@ You can use this feature a number of times equal to your Wisdom modifier (minimu
 
 ### Level 17: Precise Hunter (**Changed)
 You can now score a Critical Hit on a roll of 18–20 on your Hunter's Marked target (does not include Primal Companion attacks).
+(You can’t expand your crit range on the same attack by other features.)
 
 ### Level 18: Feral Senses (RAW)
 Your connection to the forces of nature grants you Blindsight with a range of 30 feet.
@@ -146,9 +145,8 @@ You gain an Epic Boon feat or another feat of your choice for which you qualify.
 
 ### Level 20: Foe Slayer (**Changed)
 When your Hunter's Marked target is below 50% HP, your next weapon attack against it deals damage as if the target were vulnerable, ignoring resistance.<br>
-(yes that means **first** double the dice on a crit and **then** double that damage on account of vulnerability)<br>
-Vulnerability ends if the target regenerates above 50% or after 1 minute, whichever comes first.
-You can use this ability once per **Long Rest**.
+Vulnerability ends if the target regenerates above 50%.
+You can use this ability once per **Short Rest**.
 
 
 ## Ranger Subclass Beastmaster
