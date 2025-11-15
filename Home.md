@@ -215,7 +215,6 @@ In addition, the first time each turn it hits a creature under the effect of you
 You can now use your Primal Companion as a **[Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** provided it's the same size or larger than you and with the following caveats:
  * Your Primal Companion cannot be ridden by **anyone but you** when used as a Mount.
  * While mounted on your Primal Companion, you can’t benefit from **[Mounted Combatant](https://dnd5e.wikidot.com/feat:mounted-combatant)**.
- * While mounted on your Primal Companion, the companion uses the controlled mount rules. It provokes opportunity attacks as normal. You can still use subclass features that require your Bonus Action.
  * While mounted on your Primal Companion, neither of you can take the Dash action unless your companion **forgoes all attacks this turn**.
    * No disengage dashing drive-by quadruple attacks
 
