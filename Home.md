@@ -73,7 +73,7 @@ You can Concentrate on Hunter’s Mark in addition to one other Ranger Spell tha
 
 If the Hunter's Marked target drops to 0 HP, you can choose another target that you can see within range as a Free Action on your turn or as a Reaction on someone elses turn (otherwise choosing a new target takes a Bonus Action like normal).<br>
 
-The Hunter's Mark can trigger on a maximum of **three times** of your weapon or Primal Companions hits each round.<br>
+The Hunter's Mark can trigger its damage a maximum of **three times** each round.<br>
 
 ##### Hunter's Mark damage die table:
 | Ranger lvl | die |
