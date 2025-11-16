@@ -209,7 +209,7 @@ as your **Bonus Action**, when the companion is adjacent to a creature you can s
 In addition, when the Primal Companion deals damage the first time on its turn with an attack (not including effects like poison), it can deal your choice of Force damage or its normal damage type.
 
 ### Level 11: Bestial Fury (**Changed)
-When your Primal Companion takes the **Attack action**, you can expend your **Bonus Action** to allow the Primal Companion a **second attack**.<br>
+When your Primal Companion takes the **Attack action**, you can expend your **Bonus Action** to allow the Primal Companion an **etra attack**.<br>
 In addition, the first time each turn it hits a creature under the effect of your **Hunter’s Mark** spell, the beast deals extra Force damage equal to the bonus damage of that spell (provided that not all usages [3] of the Hunter's Mark damage have been used this turn already).
 
 You can now use your Primal Companion as a **[Mount](https://roll20.net/compendium/dnd5e/Mounts%20and%20Vehicles#content)** provided it's the same size or larger than you and with the following caveats:
