@@ -200,8 +200,7 @@ Any Save DC or escape DC of your Primal Companion form is always **your own Spel
 
 A Primal Companion summoned this way cannot make **multiattacks** and can take only **one Attack action** per turn even if the beast description would say otherwise.
 
-<div style="break-after: always;"></div>
-\pagebreak
+<div style="break-after: always;">&nbsp;</div>
 
 ### Level 7: Exceptional Training (**Changed)
 Your Primal Companion can now take the **Dash**, **Disengage** or **Dodge** Action as it's own **Bonus Action**<br>
