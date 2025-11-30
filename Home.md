@@ -205,6 +205,9 @@ A Primal Companion summoned this way cannot make **multiattacks** and can take o
 Your Primal Companion can now take the **Dash**, **Disengage** or **Dodge** Action as it's own **Bonus Action**<br>
   **OR**<br>
 as your **Bonus Action**, when the companion is adjacent to a creature you can see, it can use a **Help Action** to give you **advantage** on that creature for your next attack this turn.
+<br>
+  **OR**<br>
+if the beasts stats block allows for an attack as a bonus action, your Primal Companion can choose to do so.
 
 In addition, when the Primal Companion deals damage the first time on its turn with an attack (not including effects like poison), it can deal your choice of Force damage or its normal damage type.
 
